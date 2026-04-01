@@ -21,7 +21,7 @@ if 'kb_loaded' not in st.session_state:
     stats = st.session_state.rag_engine.get_stats()
     st.session_state.kb_loaded = stats['loaded']
 
-# 侧边栏 - 知识库管理
+# ==================== 侧边栏 ====================
 with st.sidebar:
     st.title("📚 知识库管理")
 
@@ -113,7 +113,7 @@ with st.sidebar:
                     else:
                         st.error("❌ 未找到有效文档")
 
-# 主界面 - 聊天区域
+# ==================== 主界面 - 聊天区域 ====================
 st.title("🤖 智能客服助手")
 st.caption("基于RAG技术的企业知识库问答系统（支持知识库持久化）")
 
